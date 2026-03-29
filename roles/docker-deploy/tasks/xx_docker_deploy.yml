@@ -19,6 +19,7 @@
   community.docker.docker_network:
     name: proxy
     state: present
+  when: application_target != "media-stack"
 
 - name: Docker Deploy | Running docker-compose up
   community.docker.docker_compose_v2:
